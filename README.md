@@ -1,6 +1,17 @@
+<div align="center">
+
 # LZT AutoTrader AI
 
+**Исследователь рынка Lolzteam Market и торговый симулятор (DRY_RUN по умолчанию)**
+
 [![tests](https://github.com/rnsnwk-afk/lzt-market-autotrader/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/lzt-market-autotrader/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 Асинхронный исследователь рынка и торговый симулятор Lolzteam Market. Проверено локально на Ubuntu Linux aarch64 и Python 3.14.4. `DRY_RUN=true` по умолчанию. Реальные покупки и публикации требуют нескольких независимых настроек; переписки покупателей отключены.
 
