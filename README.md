@@ -1,5 +1,7 @@
 # LZT AutoTrader AI
 
+[![tests](https://github.com/rnsnwk-afk/lzt-market-autotrader/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/lzt-market-autotrader/actions/workflows/tests.yml)
+
 Асинхронный исследователь рынка и торговый симулятор Lolzteam Market. Проверено локально на Ubuntu Linux aarch64 и Python 3.14.4. `DRY_RUN=true` по умолчанию. Реальные покупки и публикации требуют нескольких независимых настроек; переписки покупателей отключены.
 
 ## Установка в Ubuntu под Termux/proot
