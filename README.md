@@ -1,21 +1,26 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="LZT AutoTrader AI — Аналитика и симулятор">
+  </picture>
+</p>
 
-# LZT AutoTrader AI
+<p align="center">
+  <a href="#start"><img src="docs/readme/start-mint.svg" alt="Запуск" width="112"></a> &nbsp;
+  <a href="https://github.com/rnsnwk-afk/lzt-market-autotrader/archive/refs/heads/main.zip"><img src="docs/readme/zip.svg" alt="Скачать ZIP" width="147"></a>
+</p>
 
-**Исследователь рынка Lolzteam Market и торговый симулятор (DRY_RUN по умолчанию)**
+<p align="center"><strong>Исследователь рынка Lolzteam Market и торговый симулятор (DRY_RUN по умолчанию)</strong></p>
 
-[![tests](https://github.com/rnsnwk-afk/lzt-market-autotrader/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/lzt-market-autotrader/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+<p align="center"><sub>Python · SQLite · <a href="LICENSE">MIT</a></sub></p>
 
-</div>
-
-## О проекте
+## <a><img src="docs/readme/bars.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
 Асинхронный исследователь рынка и торговый симулятор Lolzteam Market. Проверено локально на Ubuntu Linux aarch64 и Python 3.14.4. `DRY_RUN=true` по умолчанию. Реальные покупки и публикации требуют нескольких независимых настроек; переписки покупателей отключены.
 
-## Установка в Ubuntu под Termux/proot
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Установка в Ubuntu под Termux/proot
 
 ```bash
 apt update
@@ -81,4 +86,8 @@ cp .env.example .env  # если .env уже есть, не перезаписы
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-mint.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[![tests](https://github.com/rnsnwk-afk/lzt-market-autotrader/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/lzt-market-autotrader/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
