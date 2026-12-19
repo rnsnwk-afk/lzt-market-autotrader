@@ -12,7 +12,12 @@
 
 <p align="center"><strong>Исследователь рынка Lolzteam Market и торговый симулятор (DRY_RUN по умолчанию)</strong></p>
 
-<p align="center"><sub>Python · SQLite · <a href="LICENSE">MIT</a></sub></p>
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/lzt-market-autotrader/actions/workflows/tests.yml"><img src="https://github.com/rnsnwk-afk/lzt-market-autotrader/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT"></a>
+</p>
 
 ## <a><img src="docs/readme/bars.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
@@ -90,4 +95,4 @@ cp .env.example .env  # если .env уже есть, не перезаписы
   <a href="https://t.me/cunemu"><img src="docs/readme/dm-mint.svg" alt="Написать в Telegram" width="222"></a>
 </p>
 
-[![tests](https://github.com/rnsnwk-afk/lzt-market-autotrader/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/lzt-market-autotrader/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
+[Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
